@@ -1,0 +1,127 @@
+{"section_id": "executionmodel.html#execution-model", "number": "4", "title": "Execution model", "parent_id": null}
+{"section_id": "executionmodel.html#structure-of-a-program", "number": "4.1", "title": "Structure of a program", "parent_id": "executionmodel.html#execution-model"}
+{"section_id": "executionmodel.html#naming-and-binding", "number": "4.2", "title": "Naming and binding", "parent_id": "executionmodel.html#execution-model"}
+{"section_id": "executionmodel.html#binding-of-names", "number": "4.2.1", "title": "Binding of names", "parent_id": "executionmodel.html#naming-and-binding"}
+{"section_id": "executionmodel.html#resolution-of-names", "number": "4.2.2", "title": "Resolution of names", "parent_id": "executionmodel.html#naming-and-binding"}
+{"section_id": "executionmodel.html#annotation-scopes", "number": "4.2.3", "title": "Annotation scopes", "parent_id": "executionmodel.html#naming-and-binding"}
+{"section_id": "executionmodel.html#lazy-evaluation", "number": "4.2.4", "title": "Lazy evaluation", "parent_id": "executionmodel.html#naming-and-binding"}
+{"section_id": "executionmodel.html#builtins-and-restricted-execution", "number": "4.2.5", "title": "Builtins and restricted execution", "parent_id": "executionmodel.html#naming-and-binding"}
+{"section_id": "executionmodel.html#interaction-with-dynamic-features", "number": "4.2.6", "title": "Interaction with dynamic features", "parent_id": "executionmodel.html#naming-and-binding"}
+{"section_id": "executionmodel.html#exceptions", "number": "4.3", "title": "Exceptions", "parent_id": "executionmodel.html#execution-model"}
+{"section_id": "import.html#the-import-system", "number": "5", "title": "The import system", "parent_id": null}
+{"section_id": "import.html#importlib", "number": "5.1", "title": "importlib", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#packages", "number": "5.2", "title": "Packages", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#regular-packages", "number": "5.2.1", "title": "Regular packages", "parent_id": "import.html#packages"}
+{"section_id": "import.html#namespace-packages", "number": "5.2.2", "title": "Namespace packages", "parent_id": "import.html#packages"}
+{"section_id": "import.html#searching", "number": "5.3", "title": "Searching", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#the-module-cache", "number": "5.3.1", "title": "The module cache", "parent_id": "import.html#searching"}
+{"section_id": "import.html#finders-and-loaders", "number": "5.3.2", "title": "Finders and loaders", "parent_id": "import.html#searching"}
+{"section_id": "import.html#import-hooks", "number": "5.3.3", "title": "Import hooks", "parent_id": "import.html#searching"}
+{"section_id": "import.html#the-meta-path", "number": "5.3.4", "title": "The meta path", "parent_id": "import.html#searching"}
+{"section_id": "import.html#loading", "number": "5.4", "title": "Loading", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#loaders", "number": "5.4.1", "title": "Loaders", "parent_id": "import.html#loading"}
+{"section_id": "import.html#submodules", "number": "5.4.2", "title": "Submodules", "parent_id": "import.html#loading"}
+{"section_id": "import.html#module-specs", "number": "5.4.3", "title": "Module specs", "parent_id": "import.html#loading"}
+{"section_id": "import.html#path-attributes-on-modules", "number": "5.4.4", "title": "__path__ attributes on modules", "parent_id": "import.html#loading"}
+{"section_id": "import.html#module-reprs", "number": "5.4.5", "title": "Module reprs", "parent_id": "import.html#loading"}
+{"section_id": "import.html#cached-bytecode-invalidation", "number": "5.4.6", "title": "Cached bytecode invalidation", "parent_id": "import.html#loading"}
+{"section_id": "import.html#the-path-based-finder", "number": "5.5", "title": "The Path Based Finder", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#path-entry-finders", "number": "5.5.1", "title": "Path entry finders", "parent_id": "import.html#the-path-based-finder"}
+{"section_id": "import.html#path-entry-finder-protocol", "number": "5.5.2", "title": "Path entry finder protocol", "parent_id": "import.html#the-path-based-finder"}
+{"section_id": "import.html#replacing-the-standard-import-system", "number": "5.6", "title": "Replacing the standard import system", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#package-relative-imports", "number": "5.7", "title": "Package Relative Imports", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#special-considerations-for-main", "number": "5.8", "title": "Special considerations for __main__", "parent_id": "import.html#the-import-system"}
+{"section_id": "import.html#main-spec", "number": "5.8.1", "title": "__main__.__spec__", "parent_id": "import.html#special-considerations-for-main"}
+{"section_id": "import.html#references", "number": "5.9", "title": "References", "parent_id": "import.html#the-import-system"}
+{"section_id": "expressions.html#expressions", "number": "6", "title": "Expressions", "parent_id": null}
+{"section_id": "expressions.html#arithmetic-conversions", "number": "6.1", "title": "Arithmetic conversions", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#atoms", "number": "6.2", "title": "Atoms", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#atom-identifiers", "number": "6.2.1", "title": "Identifiers (Names)", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#index-5", "number": "6.2.1.1", "title": "Private name mangling", "parent_id": "expressions.html#atom-identifiers"}
+{"section_id": "expressions.html#literals", "number": "6.2.2", "title": "Literals", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#parenthesized-forms", "number": "6.2.3", "title": "Parenthesized forms", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#displays-for-lists-sets-and-dictionaries", "number": "6.2.4", "title": "Displays for lists, sets and dictionaries", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#list-displays", "number": "6.2.5", "title": "List displays", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#set-displays", "number": "6.2.6", "title": "Set displays", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#dictionary-displays", "number": "6.2.7", "title": "Dictionary displays", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#generator-expressions", "number": "6.2.8", "title": "Generator expressions", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#yield-expressions", "number": "6.2.9", "title": "Yield expressions", "parent_id": "expressions.html#atoms"}
+{"section_id": "expressions.html#generator-iterator-methods", "number": "6.2.9.1", "title": "Generator-iterator methods", "parent_id": "expressions.html#yield-expressions"}
+{"section_id": "expressions.html#examples", "number": "6.2.9.2", "title": "Examples", "parent_id": "expressions.html#yield-expressions"}
+{"section_id": "expressions.html#asynchronous-generator-functions", "number": "6.2.9.3", "title": "Asynchronous generator functions", "parent_id": "expressions.html#yield-expressions"}
+{"section_id": "expressions.html#asynchronous-generator-iterator-methods", "number": "6.2.9.4", "title": "Asynchronous generator-iterator methods", "parent_id": "expressions.html#yield-expressions"}
+{"section_id": "expressions.html#primaries", "number": "6.3", "title": "Primaries", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#attribute-references", "number": "6.3.1", "title": "Attribute references", "parent_id": "expressions.html#primaries"}
+{"section_id": "expressions.html#subscriptions", "number": "6.3.2", "title": "Subscriptions", "parent_id": "expressions.html#primaries"}
+{"section_id": "expressions.html#slicings", "number": "6.3.3", "title": "Slicings", "parent_id": "expressions.html#primaries"}
+{"section_id": "expressions.html#calls", "number": "6.3.4", "title": "Calls", "parent_id": "expressions.html#primaries"}
+{"section_id": "expressions.html#await-expression", "number": "6.4", "title": "Await expression", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#the-power-operator", "number": "6.5", "title": "The power operator", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#unary-arithmetic-and-bitwise-operations", "number": "6.6", "title": "Unary arithmetic and bitwise operations", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#binary-arithmetic-operations", "number": "6.7", "title": "Binary arithmetic operations", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#shifting-operations", "number": "6.8", "title": "Shifting operations", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#binary-bitwise-operations", "number": "6.9", "title": "Binary bitwise operations", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#comparisons", "number": "6.10", "title": "Comparisons", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#value-comparisons", "number": "6.10.1", "title": "Value comparisons", "parent_id": "expressions.html#comparisons"}
+{"section_id": "expressions.html#membership-test-operations", "number": "6.10.2", "title": "Membership test operations", "parent_id": "expressions.html#comparisons"}
+{"section_id": "expressions.html#is-not", "number": "6.10.3", "title": "Identity comparisons", "parent_id": "expressions.html#comparisons"}
+{"section_id": "expressions.html#boolean-operations", "number": "6.11", "title": "Boolean operations", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#assignment-expressions", "number": "6.12", "title": "Assignment expressions", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#conditional-expressions", "number": "6.13", "title": "Conditional expressions", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#lambda", "number": "6.14", "title": "Lambdas", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#expression-lists", "number": "6.15", "title": "Expression lists", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#evaluation-order", "number": "6.16", "title": "Evaluation order", "parent_id": "expressions.html#expressions"}
+{"section_id": "expressions.html#operator-precedence", "number": "6.17", "title": "Operator precedence", "parent_id": "expressions.html#expressions"}
+{"section_id": "simple_stmts.html#simple-statements", "number": "7", "title": "Simple statements", "parent_id": null}
+{"section_id": "simple_stmts.html#expression-statements", "number": "7.1", "title": "Expression statements", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#assignment-statements", "number": "7.2", "title": "Assignment statements", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#augmented-assignment-statements", "number": "7.2.1", "title": "Augmented assignment statements", "parent_id": "simple_stmts.html#assignment-statements"}
+{"section_id": "simple_stmts.html#annotated-assignment-statements", "number": "7.2.2", "title": "Annotated assignment statements", "parent_id": "simple_stmts.html#assignment-statements"}
+{"section_id": "simple_stmts.html#the-assert-statement", "number": "7.3", "title": "The assert statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-pass-statement", "number": "7.4", "title": "The pass statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-del-statement", "number": "7.5", "title": "The del statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-return-statement", "number": "7.6", "title": "The return statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-yield-statement", "number": "7.7", "title": "The yield statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-raise-statement", "number": "7.8", "title": "The raise statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-break-statement", "number": "7.9", "title": "The break statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-continue-statement", "number": "7.10", "title": "The continue statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-import-statement", "number": "7.11", "title": "The import statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#future-statements", "number": "7.11.1", "title": "Future statements", "parent_id": "simple_stmts.html#the-import-statement"}
+{"section_id": "simple_stmts.html#the-global-statement", "number": "7.12", "title": "The global statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-nonlocal-statement", "number": "7.13", "title": "The nonlocal statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "simple_stmts.html#the-type-statement", "number": "7.14", "title": "The type statement", "parent_id": "simple_stmts.html#simple-statements"}
+{"section_id": "compound_stmts.html#compound-statements", "number": "8", "title": "Compound statements", "parent_id": null}
+{"section_id": "compound_stmts.html#the-if-statement", "number": "8.1", "title": "The if statement", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#the-while-statement", "number": "8.2", "title": "The while statement", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#the-for-statement", "number": "8.3", "title": "The for statement", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#the-try-statement", "number": "8.4", "title": "The try statement", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#except-clause", "number": "8.4.1", "title": "except clause", "parent_id": "compound_stmts.html#the-try-statement"}
+{"section_id": "compound_stmts.html#except-star", "number": "8.4.2", "title": "except* clause", "parent_id": "compound_stmts.html#the-try-statement"}
+{"section_id": "compound_stmts.html#else-clause", "number": "8.4.3", "title": "else clause", "parent_id": "compound_stmts.html#the-try-statement"}
+{"section_id": "compound_stmts.html#finally-clause", "number": "8.4.4", "title": "finally clause", "parent_id": "compound_stmts.html#the-try-statement"}
+{"section_id": "compound_stmts.html#the-with-statement", "number": "8.5", "title": "The with statement", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#the-match-statement", "number": "8.6", "title": "The match statement", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#overview", "number": "8.6.1", "title": "Overview", "parent_id": "compound_stmts.html#the-match-statement"}
+{"section_id": "compound_stmts.html#guards", "number": "8.6.2", "title": "Guards", "parent_id": "compound_stmts.html#the-match-statement"}
+{"section_id": "compound_stmts.html#irrefutable-case-blocks", "number": "8.6.3", "title": "Irrefutable Case Blocks", "parent_id": "compound_stmts.html#the-match-statement"}
+{"section_id": "compound_stmts.html#patterns", "number": "8.6.4", "title": "Patterns", "parent_id": "compound_stmts.html#the-match-statement"}
+{"section_id": "compound_stmts.html#or-patterns", "number": "8.6.4.1", "title": "OR Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#as-patterns", "number": "8.6.4.2", "title": "AS Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#literal-patterns", "number": "8.6.4.3", "title": "Literal Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#capture-patterns", "number": "8.6.4.4", "title": "Capture Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#wildcard-patterns", "number": "8.6.4.5", "title": "Wildcard Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#value-patterns", "number": "8.6.4.6", "title": "Value Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#group-patterns", "number": "8.6.4.7", "title": "Group Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#sequence-patterns", "number": "8.6.4.8", "title": "Sequence Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#mapping-patterns", "number": "8.6.4.9", "title": "Mapping Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#class-patterns", "number": "8.6.4.10", "title": "Class Patterns", "parent_id": "compound_stmts.html#patterns"}
+{"section_id": "compound_stmts.html#function-definitions", "number": "8.7", "title": "Function definitions", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#class-definitions", "number": "8.8", "title": "Class definitions", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#coroutines", "number": "8.9", "title": "Coroutines", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#coroutine-function-definition", "number": "8.9.1", "title": "Coroutine function definition", "parent_id": "compound_stmts.html#coroutines"}
+{"section_id": "compound_stmts.html#the-async-for-statement", "number": "8.9.2", "title": "The async for statement", "parent_id": "compound_stmts.html#coroutines"}
+{"section_id": "compound_stmts.html#the-async-with-statement", "number": "8.9.3", "title": "The async with statement", "parent_id": "compound_stmts.html#coroutines"}
+{"section_id": "compound_stmts.html#type-parameter-lists", "number": "8.10", "title": "Type parameter lists", "parent_id": "compound_stmts.html#compound-statements"}
+{"section_id": "compound_stmts.html#generic-functions", "number": "8.10.1", "title": "Generic functions", "parent_id": "compound_stmts.html#type-parameter-lists"}
+{"section_id": "compound_stmts.html#generic-classes", "number": "8.10.2", "title": "Generic classes", "parent_id": "compound_stmts.html#type-parameter-lists"}
+{"section_id": "compound_stmts.html#generic-type-aliases", "number": "8.10.3", "title": "Generic type aliases", "parent_id": "compound_stmts.html#type-parameter-lists"}

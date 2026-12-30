@@ -1,0 +1,9 @@
+group,method,questions,Hit@5,MRR@10
+all,A,30,0.900000,0.628095
+all,B,30,0.933333,0.527222
+local,A,10,1.000000,0.900000
+local,B,10,1.000000,0.425000
+hierarchical,A,10,0.800000,0.317619
+hierarchical,B,10,1.000000,0.883333
+cross-reference,A,10,0.900000,0.666667
+cross-reference,B,10,0.800000,0.273333

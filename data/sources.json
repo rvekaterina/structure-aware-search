@@ -1,0 +1,17 @@
+{
+  "title": "The Python Language Reference",
+  "version": "3.12.8",
+  "base_url": "https://docs.python.org/release/3.12.8/reference/",
+  "printed_pages": [59, 132],
+  "chapters": [
+    "executionmodel.html",
+    "import.html",
+    "expressions.html",
+    "simple_stmts.html",
+    "compound_stmts.html"
+  ],
+  "html": {
+    "url": "https://www.python.org/ftp/python/doc/3.12.8/python-3.12.8-docs-html.zip",
+    "sha256": "cdcdd1b87b4f36c31f96553730589d679bcc859381cf651f6896931ee2df5097"
+  }
+}
